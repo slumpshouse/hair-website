@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --color-canvas: #fff6f2;
+  --color-ink: #161316;
+  --color-soft: #fff0e9;
+  --color-brand: #dc4d84;
+  --color-brand-dark: #b7396a;
+  --color-card: #ffffff;
+  --color-border: #f4d9df;
+}
+
+@theme inline {
+  --font-sans: var(--font-body);
+  --font-serif: var(--font-heading);
+}
+
+* {
+  border-color: var(--color-border);
+}
+
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-body), sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading), serif;
+}
+
+.site-shell {
+  margin: 0 auto;
+  width: min(1140px, calc(100% - 2rem));
+}
+
+.brand-button {
+  @apply inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold tracking-wide transition;
+  background: linear-gradient(120deg, var(--color-brand) 0%, var(--color-brand-dark) 100%);
+  color: #fff;
+  box-shadow: 0 14px 35px -20px rgba(183, 57, 106, 0.85);
+}
+
+.brand-button:hover {
+  transform: translateY(-2px);
+}
+
+.surface-card {
+  @apply rounded-2xl border shadow-sm;
+  background: color-mix(in srgb, var(--color-card) 94%, #ffffff 6%);
+}
